@@ -11,6 +11,7 @@
   max-threads: 128                                # Maximum threads any single job can request
   executor: slurm                                 # Use SLURM for job submission
   shadow-prefix: "/cfs/klemming/scratch/s/snilen" # Directory for shadow rules (isolated temp directories)
+  benchmark-extended: true                        # Get extra benchmark metrics on slurmjobs jobs
 
   # Conda and apptainer configuration
   conda-prefix: "/cfs/klemming/projects/supr/snic2020-6-170/snakemake/conda-share"     # Shared conda env location
@@ -20,9 +21,9 @@
         
   # slurm resources applied to all jobs
   default-resources:
-    - "mem_mb=(threads*3000)" # Changed from 1700 to 3000 after the error Out Of Memory for 
+    - "mem_mb=(threads*1700)" # In case of out of memory set specific resorces not the global as here
     - "runtime=60"
-    - "slurm_account=naiss2025-22-1413"
+    - "slurm_account=naiss2026-3-619"
     - "slurm_partition=shared"
     - "nodes=1"
     - "tmpdir='/cfs/klemming/scratch/s/snilen'"
@@ -98,9 +99,9 @@
 
     # Sample QC
     samtools_flagstat: 1
-    qualimap: 4
-    qualimap_userprovided: 4
-    qualimap_multiqc: 2
+    qualimap: 8 # increased from 4 2026/09/21
+    qualimap_userprovided: 8 # increased from 4 2026/09/21
+    qualimap_multiqc: 8 # increased from 2 2026/09/21
     endo_cont: 1
     compile_endo_cont: 1
     ind_unfiltered_depth: "attempt"
@@ -141,7 +142,7 @@
     angsd_doMaf: "attempt"
 
     # Linkage disequilibrium (LD) calculation, decay, and pruning
-    ngsLD_estLD: "attempt"
+    ngsLD_estLD: "attempt * 6" # Changed from "attempt" 2026-11-11
     combine_LD_files: 1
     ngsLD_prune_sites: 4
     prune_chunk_beagle: "attempt"
@@ -250,14 +251,15 @@
       runtime: "6d12h"
       mem_mb: 120000
     repeatmasker:
-      runtime: "1d8h"
+      runtime: "3d" # Addead in 2026-09-21 and took away repeadmasker and repeat_sum because this is the way Zach did it. Reversed it 2026-10-12
       mem_mb: 30000
     repeat_sum:
-      runtime: "1h"
+      runtime: "3h"
 
     ## Depth filtering
     angsd_depth:
-      runtime: "attempt * 720"
+      runtime: "attempt * 720" # Got two attempts, increase 1440 or a bit more?
+      mem_mb: 48000 # ! I increased it 
     combine_depths:
       runtime: "6h"
     summarize_depths:
@@ -292,6 +294,7 @@
       runtime: "3h"
     fastp_multiqc:
       runtime: "1h"
+      mem_mb: 3000 # Previously requested 1700M; peak usage was 1542804K (~1.47 GiB)
 
     # Mapping
     bwa_aln_merged:
@@ -395,7 +398,7 @@
     # ANGSD -doGlf2/-doMaf (Beagle/MAFs)
     angsd_doGlf2:
       runtime: "attempt * 720"
-      mem_mb: 12000
+      mem_mb: 12000 # Addead 2026-10-14 after OUT_OF_MEMORY (It used 6800 MB before failier)
     merge_beagle:
       runtime: "4h"
     merge_maf:
@@ -409,7 +412,8 @@
 
     # Linkage disequilibrium (LD) calculation, decay, and pruning
     ngsLD_estLD:
-      runtime: "attempt * 2160" # This si for first attempt with 42 samples
+      runtime: "attempt * 2160" # This is for first attempt with 42 samples
+      mem_mb: 20000 # Updated from 12000 2026-11-11
     combine_LD_files:
       runtime: "1h"
     ngsLD_prune_sites:
@@ -422,7 +426,7 @@
       runtime: "1h"
     fit_LD_decay:
       runtime: "8h"
-      mem_mb: 70000 # Includead after failer on memeory for making plot
+      mem_mb: 120000 # Includead after failer on memeory for making plot (Increased from 70000)
 
     # Kinship/relatedness
     est_kinship_stats_sfs:
