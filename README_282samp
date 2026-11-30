@@ -1,0 +1,36 @@
+README
+
+This analyses uses PopGLen v0.4.3 as its main tool and its documentation can be found here: https://zjnolen.github.io/PopGLen/v0.4.3/. We will change to an updated version after mapping of all 282 samples + potential resequencing. 
+Pipeline testing with 43 samples
+
+We initially tested the PopGlen pipeline using a subset of 43 individuals from the full dataset of 282 samples. This test dataset was named:
+Hoje-43samp-test
+
+The analysis was performed in:
+/cfs/klemming/projects/supr/snic2020-6-170/Sofie_N/FluctSel-Ischnura
+The 43 samples were mapped and processed through the PopGlen pipeline to generate filtered BAM files. These files were then used for the linkage disequilibrium (LD) analyses.
+The analysis reached the LD pruning/plotting stage, but we ran out of time while generating the graphical version of the LD pruning results.
+
+Zach has since developed a new version of this part of the pipeline. It will be tested in:
+/cfs/klemming/projects/supr/snic2020-6-170/Sofie_N/PopGlen_Versions/PopGLen_v0.4.4_sliding-window-pruning
+
+Processing the full set of 282 samples
+For the incoming samples from SciLifeLab, information about mapping depth was needed. Therefore, the mapping/depth analysis for the full set of 282 samples was run within the existing FluctSel-Ischnura project.
+The configuration file used for this analysis was:
+/cfs/klemming/projects/supr/snic2020-6-170/Sofie_N/FluctSel-Ischnura/config/config-mapping282samp.yaml
+Important: dataset naming
+The configuration file for the 282-sample analysis still used the dataset name:
+Hoje-43samp-test
+
+This is the same name that was originally used for the 43-sample test dataset.
+As a result, some outputs originally generated from the 43-sample dataset were overwritten by outputs from the 282-sample analysis, while other outputs were not overwritten.
+Consequently, the following directory may now contain a mixture of results generated from the 43-sample test dataset and the 282-sample dataset:
+results/datasets/Hoje-43samp-test/
+This could cause confusion in future analyses and is therefore explained here.
+
+BAM files
+The BAM files themselves are not affected by the dataset naming issue.
+They are stored outside the dataset-specific directory under:
+results/mapping/
+The BAM filenames do not contain the dataset name (Hoje-43samp-test). Therefore, changing or reusing the dataset name does not overwrite the BAM files based on the dataset name.
+
