@@ -101,10 +101,10 @@ for id in $(cat "$SAMPLES_ID"); do
         echo "$(date) [DEBUG]       Processing file: $file"
 
         # Extract unit name from path
-        UNIT=$(echo "$file" | cut -f 11 -d "/")
+        UNIT=$(basename "$file" | cut -d "_" -f 1,2) # Assumes a set file structure. Was changed form: UNIT=$(echo "$file" | cut -f 11 -d "/")
 
         # Extract lane number and remove L00 prefix
-        LANE=$(echo "$file" | cut -f 9 -d "_" | sed 's/L00//g')
+        LANE=$(basename "$file" | cut -d "_" -f 4 | sed 's/L00//g') # Use basename to exclude the directory path, making lane extraction independent of the folder structure.: LANE=$(echo "$file" | cut -f 9 -d "_" | sed 's/L00//g')
 
         # Combine unit and lane for final unit identifier
         UNIT_FIN="${UNIT}.${LANE}"
