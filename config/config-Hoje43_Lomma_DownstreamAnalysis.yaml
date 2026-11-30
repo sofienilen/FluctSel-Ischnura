@@ -163,7 +163,7 @@ params:
     rnd_sample_decay: 0.01
     fit_LDdecay_extra: "--fit_level 1 --plot_size 3,6 --plot_data --plot_no_legend --plot_y_lim 1"
     fit_LDdecay_n_correction: true
-    prune_method: "window" # Addead from Zach update: 
+    prune_method: "window" # Addead from Zach update: There will be reruns so make new 
     max_kb_dist_pruning_dataset: 25 # used for PCA, Admix, not ngsF-HMM
     pruning_min-weight_dataset: 0.2 # used for PCA, Admix, not ngsF-HMM
   ngsf-hmm:
