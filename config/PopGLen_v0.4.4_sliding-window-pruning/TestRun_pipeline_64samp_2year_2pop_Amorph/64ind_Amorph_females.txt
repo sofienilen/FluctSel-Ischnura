@@ -1,0 +1,65 @@
+Genus	Species	Year_LifeStage_Loc	Season	Date	ID	Scan.id	Sex	Morph	All_ages_morph	Tube_ID	NGI.ID	Age	NGI_plateID	Season.id	Locale	Copula	Part.id	Eggcount	LifeStage	Colour	Locale_Sex	Locale_Morph	Locale_LifeStage	perc.total.map	allsites-filts.depth.mean
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-20	75760	700	Female	androchrome	A	23.700	P41108_291	mature	P41108P2	2023.700	Hoje_A_7	1	699	401	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.09	6.963
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-20	75796	718	Female	androchrome	A	23.718	P41108_207	mature	P41108P2	2023.718	Hoje_A_7	1	717	349	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.26	6.146
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-20	75781	711	Female	androchrome	A	23.711	P41108_206	mature	P41108P2	2023.711	Hoje_A_7	1	712	13	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	98.80	6.134
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-07-10	76562	988	Female	androchrome	A	23.988	P41108_226	mature	P41108P2	2023.988	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.25	5.781
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-07-24	77361	1179	Female	androchrome	A	23.1179	P41108_180	mature	P41108P1	2023.1179	Lomma	1	1178	6	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.19	5.844
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-07-24	77362	1182	Female	androchrome	A	23.1182	P41108_167	mature	P41108P1	2023.1182	Lomma	0	NA	NA	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.20	5.567
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-13	75317	456	Female	androchrome	A	23.456	P41108_420	mature	P41108P4	2023.456	Lomma	1	457	49	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.20	5.215
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-26	76028	803	Female	androchrome	A	23.803	P41108_248	immature	P41108P2	2023.803	Lomma	0	NA	NA	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.28	5.085
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-20	75756	699	Male		NA	23.699	P41108_283	mature	P41108P2	2023.699	Hoje_A_7	1	700	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.08	6.871
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-20	75779	710	Male		NA	23.710	P41108_201	mature	P41108P2	2023.710	Hoje_A_7	1	709	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.29	6.553
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-07	74880	268	Male		NA	23.268	P41108_277	mature	P41108P2	2023.268	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.22	6.363
+Ischnura	elegans	2023_Ad_Hoje_A_7	2023	2023-06-07	74847	251	Male		NA	23.251	P41108_281	mature	P41108P2	2023.251	Hoje_A_7	1	250	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.29	6.165
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-13	75344	482	Male		NA	23.482	P41108_171	mature	P41108P1	2023.482	Lomma	0	NA	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.31	7.147
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-13	75347	483	Male		NA	23.483	P41108_172	mature	P41108P1	2023.483	Lomma	0	NA	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.25	7.100
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-13	75348	484	Male		NA	23.484	P41108_173	mature	P41108P1	2023.484	Lomma	0	NA	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.29	6.822
+Ischnura	elegans	2023_Ad_Lomma	2023	2023-06-13	75349	485	Male		NA	23.485	P41108_174	mature	P41108P1	2023.485	Lomma	0	NA	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.24	6.552
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	13	NA	Female	NA	NA	L23.13	P41108_343	Larvae	P41108P3	L23.13	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.51	6.655
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	34	NA	Female	NA	NA	L23.34	P41108_351	Larvae	P41108P3	L23.34	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.33	6.627
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	28	NA	Female	NA	NA	L23.28	P41108_348	Larvae	P41108P3	L23.28	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.45	5.504
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-29	280	NA	Female	NA	NA	L23.280	P41109_418	Larvae	P41109P4	L23.280	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.08	5.491
+Ischnura	elegans	2023_La_Lomma	2023	2023-05-30	316	NA	Female	NA	NA	L23.316	P41108_104	Larvae	P41108P1	L23.316	Lomma	NA	NA	NA	Larvae	BrownGreen	Lomma_F	Lomma_NA	Lomma_L	98.48	5.801
+Ischnura	elegans	2023_La_Lomma	2023	2023-05-30	318	NA	Female	NA	NA	L23.318	P41108_106	Larvae	P41108P1	L23.318	Lomma	NA	NA	NA	Larvae	BrownGreen	Lomma_F	Lomma_NA	Lomma_L	98.33	5.329
+Ischnura	elegans	2023_La_Lomma	2023	2023-06-04	390	NA	Female	NA	NA	L23.390	P41108_267	Larvae	P41108P2	L23.390	Lomma	NA	NA	NA	Larvae	Green	Lomma_F	Lomma_NA	Lomma_L	98.64	5.281
+Ischnura	elegans	2023_La_Lomma	2023	2023-05-30	333	NA	Female	NA	NA	L23.333	P41108_265	Larvae	P41108P2	L23.333	Lomma	NA	NA	NA	Larvae	Brown	Lomma_F	Lomma_NA	Lomma_L	97.89	5.184
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	45	NA	Male	NA	NA	L23.45	P41108_382	Larvae	P41108P3	L23.45	Hoje_A_7	NA	NA	NA	Larvae	Green	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	97.61	6.498
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	38	NA	Male	NA	NA	L23.38	P41109_227	Larvae	P41109P2	L23.38	Hoje_A_7	NA	NA	NA	Larvae	Green	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	98.20	5.580
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	21	NA	Male	NA	NA	L23.21	P41109_218	Larvae	P41109P2	L23.21	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	97.54	5.578
+Ischnura	elegans	2023_La_Hoje_A_7	2023	2023-05-18	24	NA	Male	NA	NA	L23.24	P41109_221	Larvae	P41109P2	L23.24	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	98.05	5.348
+Ischnura	elegans	2023_La_Lomma	2023	2023-05-30	315	NA	Male	NA	NA	L23.315	P41108_102	Larvae	P41108P1	L23.315	Lomma	NA	NA	NA	Larvae	Green	Lomma_M	Lomma_NA	Lomma_L	98.50	8.489
+Ischnura	elegans	2023_La_Lomma	2023	2023-05-30	313	NA	Male	NA	NA	L23.313	P41108_101	Larvae	P41108P1	L23.313	Lomma	NA	NA	NA	Larvae	BrownGreen	Lomma_M	Lomma_NA	Lomma_L	98.34	7.888
+Ischnura	elegans	2023_La_Lomma	2023	2023-06-04	401	NA	Male	NA	NA	L23.401	P41108_429	Larvae	P41108P4	L23.401	Lomma	NA	NA	NA	Larvae	Green	Lomma_M	Lomma_NA	Lomma_L	98.81	6.264
+Ischnura	elegans	2023_La_Lomma	2023	2023-06-04	405	NA	Male	NA	NA	L23.405	P41108_432	Larvae	P41108P4	L23.405	Lomma	NA	NA	NA	Larvae	Brown	Lomma_M	Lomma_NA	Lomma_L	98.55	5.742
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-07-03	82166	1566	Female	androchrome	A	24.1566	P41108_208	mature	P41108P2	2024.1566	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.47	7.876
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-13	80185	704	Female	androchrome	A	24.704	P41108_389	mature	P41108P3	2024.704	Hoje_A_7	1	703	286	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.27	6.958
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-13	80186	705	Female	androchrome	A	24.705	P41108_390	immature	P41108P3	2024.705	Hoje_A_7	1	706	293	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.26	6.559
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-24	81386	1249	Female	androchrome	A	24.1249	P41108_107	mature	P41108P1	2024.1249	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_F	Hoje_A_7_A	Hoje_A_7_A	99.30	5.699
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-17	80821	988	Female	androchrome	A	24.988	P41109_236	mature	P41109P2	2024.988	Lomma	0	NA	NA	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.09	5.252
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-07-26	83770	2122	Female	androchrome	A	24.2122	P41109_240	mature	P41109P2	2024.2122	Lomma	0	NA	NA	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.30	5.077
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-17	80802	978	Female	androchrome	A	24.978	P41109_333	immature	P41109P3	2024.978	Lomma	1	979	119	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.22	4.628
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-27	81654	1387	Female	androchrome	A	24.1387	P41109_237	mature	P41109P2	2024.1387	Lomma	0	NA	NA	Adult	NA	Lomma_F	Lomma_A	Lomma_A	99.27	4.443
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-24	81398	1257	Male		NA	24.1257	P41108_211	mature	P41108P2	2024.1257	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.26	6.254
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-05-29	78723	156	Male		NA	24.156	P41109_145	mature	P41109P1	2024.156	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.26	5.643
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-24	81396	1255	Male		NA	24.1255	P41108_210	mature	P41108P2	2024.1255	Hoje_A_7	0	NA	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.28	5.569
+Ischnura	elegans	2024_Ad_Hoje_A_7	2024	2024-06-24	81380	1252	Male		NA	24.1252	P41108_216	mature	P41108P2	2024.1252	Hoje_A_7	1	1251	NA	Adult	NA	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_A	99.31	5.563
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-27	81647	1381	Male		NA	24.1381	P41109_246	mature	P41109P2	2024.1381	Lomma	1	1378	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.25	5.473
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-17	80800	976	Male		NA	24.976	P41109_334	immature	P41109P3	2024.976	Lomma	1	977	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.29	4.793
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-27	81648	1374	Male		NA	24.1374	P41109_244	immature	P41109P2	2024.1374	Lomma	1	1373	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.22	4.614
+Ischnura	elegans	2024_Ad_Lomma	2024	2024-06-27	81667	1393	Male		NA	24.1393	P41109_391	mature	P41109P3	2024.1393	Lomma	0	NA	NA	Adult	NA	Lomma_M	Lomma_NA	Lomma_A	99.18	4.450
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-05-20	23	NA	Female	NA	NA	L24.23	P41108_391	Larvae	P41108P3	L24.23	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.86	5.212
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-05-29	156	NA	Female	NA	NA	L24.156	P41108_402	Larvae	P41108P4	L24.156	Hoje_A_7	NA	NA	NA	Larvae	BrownGreen	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.82	5.016
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-05-20	38	NA	Female	NA	NA	L24.38	P41109_372	Larvae	P41109P3	L24.38	Hoje_A_7	NA	NA	NA	Larvae	Green	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	98.74	4.980
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-05-29	162	NA	Female	NA	NA	L24.162	P41109_382	Larvae	P41109P3	L24.162	Hoje_A_7	NA	NA	NA	Larvae	BrownGreen	Hoje_A_7_F	Hoje_A_7_NA	Hoje_A_7_L	97.96	4.932
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-27	567	NA	Female	NA	NA	L24.567	P41109_271	Larvae	P41109P2	L24.567	Lomma	NA	NA	NA	Larvae	Brown	Lomma_F	Lomma_NA	Lomma_L	98.46	6.377
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-17	380	NA	Female	NA	NA	L24.380	P41109_466	Larvae	P41109P4	L24.380	Lomma	NA	NA	NA	Larvae	Brown	Lomma_F	Lomma_NA	Lomma_L	98.20	6.273
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-17	364	NA	Female	NA	NA	L24.364	P41109_268	Larvae	P41109P2	L24.364	Lomma	NA	NA	NA	Larvae	Clear	Lomma_F	Lomma_NA	Lomma_L	97.87	5.527
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-04	223	NA	Female	NA	NA	L24.223	P41109_265	Larvae	P41109P2	L24.223	Lomma	NA	NA	NA	Larvae	Brown	Lomma_F	Lomma_NA	Lomma_L	98.89	5.461
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-06-24	554	NA	Male	NA	NA	L24.554	P41108_114	Larvae	P41108P1	L24.554	Hoje_A_7	NA	NA	NA	Larvae	Green	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	99.17	6.200
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-06-12	314	NA	Male	NA	NA	L24.314	P41108_310	Larvae	P41108P3	L24.314	Hoje_A_7	NA	NA	NA	Larvae	Green	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	98.53	5.796
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-06-07	226	NA	Male	NA	NA	L24.226	P41108_305	Larvae	P41108P3	L24.226	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	98.87	5.716
+Ischnura	elegans	2024_La_Hoje_A_7	2024	2024-05-20	35	NA	Male	NA	NA	L24.35	P41108_293	Larvae	P41108P2	L24.35	Hoje_A_7	NA	NA	NA	Larvae	Brown	Hoje_A_7_M	Hoje_A_7_NA	Hoje_A_7_L	96.90	5.396
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-27	576	NA	Male	NA	NA	L24.576	P41109_256	Larvae	P41109P2	L24.576	Lomma	NA	NA	NA	Larvae	Brown	Lomma_M	Lomma_NA	Lomma_L	98.27	5.344
+Ischnura	elegans	2024_La_Lomma	2024	2024-05-27	92	NA	Male	NA	NA	L24.92	P41109_247	Larvae	P41109P2	L24.92	Lomma	NA	NA	NA	Larvae	Brown	Lomma_M	Lomma_NA	Lomma_L	98.92	5.100
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-27	601	NA	Male	NA	NA	L24.601	P41109_259	Larvae	P41109P2	L24.601	Lomma	NA	NA	NA	Larvae	Clear	Lomma_M	Lomma_NA	Lomma_L	99.21	4.890
+Ischnura	elegans	2024_La_Lomma	2024	2024-06-04	215	NA	Male	NA	NA	L24.215	P41109_251	Larvae	P41109P2	L24.215	Lomma	NA	NA	NA	Larvae	BrownGreen	Lomma_M	Lomma_NA	Lomma_L	98.57	4.736

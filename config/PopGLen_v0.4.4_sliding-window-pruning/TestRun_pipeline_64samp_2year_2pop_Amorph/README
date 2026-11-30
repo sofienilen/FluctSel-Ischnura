@@ -1,0 +1,14 @@
+This folder containes a config and a txt made for 64 ind from catagories bellow:
+
+Locale: Lomma, Hoje_A_7
+Year: 2023, 2024
+Sex: both
+Life-stage: Larvae, adult
+Morph: All A-morph
+
+All catagories include 4 ind (4ind. x 16groups = 64).
+All samp. have good mapping rate (minimum 96.9%) and relativeley high depth (min ind. 4.4x, min group ~4.85x).
+
+1. Use txt to move all bam files into a new one.  
+2. Make Unix and sample file
+3. Start and look what it means. 
